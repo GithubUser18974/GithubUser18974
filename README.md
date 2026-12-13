@@ -95,7 +95,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GithubUser18974&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&hide_rank=true" alt="GitHub stats" />
+
 
 
 <img src="https://streak-stats.demolab.com?user=GithubUser18974&hide_border=true&theme=tokyonight" alt="GitHub streak" />
